@@ -50,6 +50,24 @@
   background: var(--warm-highlight);
 }
 
+.site-header {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.site-header .author {
+  font-size: clamp(1.125rem, 5.7vw, 1.5rem);
+}
+
+/* Hide the loading message when JavaScript is disabled. */
+#papers-status {
+  display: none;
+}
+
+#papers-status.is-visible {
+  display: block;
+}
+
 /* Muted greys → warm greys */
 .latex-dark-auto header .author,
 .latex-dark-auto .course-meta,

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Members | Akyıldız Group</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+  .group-layout {
+    display: grid;
+    gap: 32px;
+    align-items: start;
+    margin-top: 20px;
+  }
+
+  .group-members { min-width: 0; }
+  .group-members > .member-grid { margin: 0; }
+
+  .news-feed {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .news-feed h3 { margin: 0 0 16px; font-size: 20px; }
+  .news-feed > ul { list-style: none; padding: 0; margin: 0; }
+  .news-feed > ul > li { padding: 16px 0; margin: 0; }
+  .news-feed > ul > li:first-child { padding-top: 0; }
+  .news-feed > ul > li + li { border-top: 1px solid #ddd; }
+  .news-feed > ul > li > b:first-child { display: block; margin-bottom: 6px; }
+  .news-feed ul ul { padding-left: 18px; margin: 10px 0 0; }
+  .news-feed ul ul li + li { margin-top: 10px; }
+  .news-feed > p:last-child { margin: 12px 0 0; }
+
+  @media (min-width: 1000px) {
+    body { max-width: 1280px; }
+    .group-layout {
+      grid-template-columns: minmax(0, 1fr) 310px;
+      grid-template-areas: "members news";
+    }
+    .group-members { grid-area: members; }
+    .news-feed { grid-area: news; }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .news-feed { background: #1b1b1b; border-color: #333; }
+    .news-feed > ul > li + li { border-color: #333; }
+  }
+
+  .member-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin: 20px 0 30px 0;
+  }
+
+  .member-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fafafa;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .member-photo {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #eaeaea;
+  }
+
+  .member-photo--top {
+    object-position: center top;
+  }
+
+  .member-photo--deniz {
+    object-position: center 5%;
+  }
+
+  .member-body {
+    padding: 12px 14px 14px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .member-name {
+    margin: 0;
+    font-size: 18px;
+  }
+
+  .member-role {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+  }
+
+  .member-bio {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+
+  @media (prefers-color-scheme: dark) {
+
+    .member-card {
+      background: #1b1b1b;
+      border: 1px solid #333;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    }
+    .member-role {
+      color: #cfcfcf;
+    }
+    .member-bio {
+      color: #e0e0e0;
+    }
+  }
+  </style>
+  <link rel="stylesheet" href="warm.css" />
+</head>
+<body id="top" class="text-justify latex-dark-auto">
+  <header class="site-header">
+    <h1>Akyıldız Group</h1>
+    <nav class="author" aria-label="Main navigation">
+      <a href="./">Home</a>
+      <span aria-hidden="true">|</span>
+      <span aria-current="page">Members</span>
+      <span aria-hidden="true">|</span>
+      <a href="papers.html">Papers</a>
+      <span aria-hidden="true">|</span>
+      <a href="https://blog.akyildiz.group/">Blog</a>
+      <span aria-hidden="true">|</span>
+      <a href="faq.html">Faq</a>
+    </nav>
+  </header>
+  <main>
+<h3 id="group-members-title">Group Members</h3>
+<div class="group-layout">
+
+<section class="group-members" aria-labelledby="group-members-title">
+  <div class="member-grid">
+    <div class="member-card">
+      <img class="member-photo member-photo--deniz" src="imgs/deniz_new_2.jpg" alt="Photo of Deniz" />
+      <div class="member-body">
+        <h4 class="member-name">O. Deniz Akyildiz</h4>
+        <p class="member-role">Assoc. Prof. — Head of Group</p>
+        <p class="member-bio">Deniz is an associate professor at Imperial who initiated the group in 2023, with broad interests in sampling, optimization, and stochastic filtering. [<a href="https://odakyildiz.com">website</a>]</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/alex.jpeg" alt="Photo of Alex Glyn-Davies" />
+      <div class="member-body">
+        <h4 class="member-name">Alex Glyn-Davies</h4>
+        <p class="member-role">Schmidt AI in Science Fellow</p>
+        <p class="member-bio">Alex joined the group in 2026 as an IX Schmidt AI in Science Fellow, sponsored by Deniz. He works on physics-informed machine learning. [<a href="https://profiles.imperial.ac.uk/a.glyndavies">website</a>]</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/arnaud.jpg" alt="Photo of Arnaud Vadeboncoeur" style="object-position: center 25%;" />
+      <div class="member-body">
+        <h4 class="member-name">Arnaud Vadeboncoeur</h4>
+        <p class="member-role">Imperial College Research Fellow</p>
+        <p class="member-bio">Arnaud is an Imperial College Research Fellow sponsored by Deniz. His main research programme is on foundations and applications of distributional inverse problems [<a href="https://arnaudvadeboncoeur.github.io/">website</a>].</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/generic.jpeg" alt="Placeholder portrait for Matthew Bentham" />
+      <div class="member-body">
+        <h4 class="member-name">Matthew Bentham</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">Matthew joined the group in 2026. He is co-supervised by <a href="https://www.ma.imperial.ac.uk/~nkantas/">Nik Kantas</a> and he is a part of <a href="https://www.mfccdt.ac.uk/">Mathematics for our Future Climate (MFC) CDT</a>.</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/paula.jpeg" alt="Photo of Paula" />
+      <div class="member-body">
+        <h4 class="member-name">Paula Cordero-Encinar</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">Paula joined the group in 2024. She works on sampling, generative models, and theoretical foundations. She is co-supervised by <a href="https://www.ma.imperial.ac.uk/~aduncan/">Andrew Duncan</a> and she is a part of <a href="https://statml.io">StatML CDT</a>. [<a href="https://paulaoak.github.io/">website</a>]</p>
+      </div>
+    </div>
+
+      <div class="member-card">
+      <img class="member-photo" src="imgs/james.jpeg" alt="Photo of James" style="object-position: center 15%;" />
+      <div class="member-body">
+        <h4 class="member-name">James Cuin</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">James joined the group in 2025. He works on statistical inference and generative models. He is co-supervised by <a href="https://yanbotang.github.io/">Yanbo Tang</a> and he is a part of <a href="https://statml.io">StatML CDT</a>.</p>
+      </div>
+    </div>
+
+        <div class="member-card">
+      <img class="member-photo member-photo--top" src="imgs/emily.jpg" alt="Photo of Emily" />
+      <div class="member-body">
+        <h4 class="member-name">Emily Ehrhardt</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">Emily joined the group in 2025. She works on Bayesian statistical models. She is co-supervised by <a href="https://randolfaltmeyer.weebly.com/">Randolf Altmeyer</a> and <a href="https://kolyanray.wordpress.com/">Kolyan Ray</a> and she is a part of <a href="https://statml.io">StatML CDT</a>.</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/joanna.jpeg" alt="Photo of Joanna" />
+      <div class="member-body">
+        <h4 class="member-name">Joanna Marks</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">Joanna joined the group in 2025. She works on generative models and optimal transport. Her second supervisor is <a href="https://sites.google.com/site/riccardopasseggeri">Riccardo Passeggeri</a> and she is a part of <a href="https://statml.io">StatML CDT</a>. [<a href="https://joanna-marks.github.io/">website</a>]</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo member-photo--top" src="imgs/paul.jpeg" alt="Photo of Paul" />
+      <div class="member-body">
+        <h4 class="member-name">Paul F. Valsecchi Oliva</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">Paul joined the group in 2023. He works on theoretical foundations of learning algorithms. His second supervisor is <a href="https://www.ma.imperial.ac.uk/~aduncan/">Andrew Duncan</a> and he is a part of <a href="https://statml.io">StatML CDT</a>.</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/tim.jpeg" alt="Photo of Tim" />
+      <div class="member-body">
+        <h4 class="member-name">Tim Wang</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">Tim joined the group in 2024. He works on generative models and interacting particle algorithms. [<a href="https://profiles.imperial.ac.uk/tim.wang20">website</a>]</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo member-photo--top" src="imgs/matthew.jpeg" alt="Photo of Matthew" />
+      <div class="member-body">
+        <h4 class="member-name">Matthew Young</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">Matthew joined the group in 2025. He works on sampling and generative models. [<a href="https://matsagad.com/about">website</a>]</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/jackie.jpeg" alt="Photo of Jackie" />
+      <div class="member-body">
+        <h4 class="member-name">Jackie Zhang</h4>
+        <p class="member-role">PhD student</p>
+        <p class="member-bio">Jackie joined the group in 2025. He works on generative models and interacting particle systems.</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/mengqi.jpeg" alt="Photo of Mengqi Chen" loading="lazy" />
+      <div class="member-body">
+        <h4 class="member-name">Mengqi Chen</h4>
+        <p class="member-role">Visiting student</p>
+        <p class="member-bio">Mengqi is a PhD student at the University of Warwick, visiting our group. She is supervised by <a href="https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/damoulas/">Theo Damoulas</a> and <a href="https://thomasberrett.github.io/">Thomas Berrett</a>. Her research interests include robust Bayesian inference and Bayesian nonparametric learning. [<a href="https://mengqichenmc.github.io/">website</a>]</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo" src="imgs/generic.jpeg" alt="Placeholder portrait for Lorenzo Di Giura del Balzo di Presenzano" />
+      <div class="member-body">
+        <h4 class="member-name">Lorenzo Di Giura del Balzo di Presenzano</h4>
+        <p class="member-role">MSci student</p>
+        <p class="member-bio">Lorenzo is an MSci student at Imperial Maths doing his fourth-year project with Deniz.</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo member-photo--top" src="imgs/alisa.jpeg" alt="Photo of Alisa Klymchuk" />
+      <div class="member-body">
+        <h4 class="member-name">Alisa Klymchuk</h4>
+        <p class="member-role">MSci student</p>
+        <p class="member-bio">Alisa is an MSci student at Imperial Maths doing her fourth-year project with Deniz.</p>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img class="member-photo member-photo--top" src="imgs/luna.jpeg" alt="Photo of Luna Piaraly" />
+      <div class="member-body">
+        <h4 class="member-name">Luna Piaraly</h4>
+        <p class="member-role">MSc Intern</p>
+        <p class="member-bio">Luna is an MSc student at ENSAE, visiting our group for an internship.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<aside class="news-feed" aria-labelledby="group-news-title">
+<h3 id="group-news-title">News from the Group</h3>
+<ul>
+  <li><b>September 2026:</b> Congratulations to <a href="https://profiles.imperial.ac.uk/tim.wang20">Tim Wang</a> and <a href="https://matsagad.com/about">Matthew Young</a> for having their papers accepted at <b>NeurIPS 2026</b>! The group will present two papers:
+    <ul>
+    <li><a href="https://arxiv.org/abs/2601.21951">Diffusion Path Samplers via Sequential Monte Carlo</a>: This paper introduces a new method for sampling diffusion paths using sequential Monte Carlo techniques.
+    </li>
+    <li><a href="https://arxiv.org/abs/2605.07907">Consistency Regularised Gradient Flows for Inverse Problems</a>: This paper presents a novel approach to solving inverse problems using consistency regularized gradient flows.
+    </li>
+  </ul>
+  </li>
+
+  <li><b>June 2026:</b> Congratulations to <a href="https://joanna-marks.github.io/">Joanna Marks</a> and <a href="https://profiles.imperial.ac.uk/tim.wang20">Tim Wang</a> on having their paper, <a href="https://arxiv.org/abs/2510.12311">Learning Latent Energy-Based Models via Interacting Particle Langevin Dynamics</a>, accepted for an oral presentation at <b>UAI 2026</b>! Out of more than 1,000 submissions, only 24 papers were selected for oral presentations -- so it is fantastic news, and well deserved!</li>
+  <li><b>May 2026:</b> Congratulations to James Cuin for getting his paper, <a href="https://arxiv.org/abs/2601.22003">Efficient Stochastic Optimisation via Sequential Monte Carlo</a>, accepted at <b>ICML 2026</b>!</li>
+</ul>
+<p><a href="https://odakyildiz.com/group/oldnews.html">Older news</a></p>
+
+</aside>
+</div>
+
+  <h3>Past (Imperial)</h3>
+
+  <h4>StatML first year (mini) project supervision</h4>
+  Peter Hyland<br>
+  Rafael Athanasiades
+
+  <h4>Summer/Visiting students and Interns</h4>
+  Arthur Gilles — (from ENS Paris-Saclay, between 04/2026-09/2026)<br>
+  Robin Mury — (from ETH Zurich, between 04/2026-09/2026)<br>
+Laura Sánchez García-Romeu — (from ENSTA Paris, between 04/2026-08/2026)<br>
+  Tom Rossa — (from ENSAE, between 07/2024-09/2024)<br>
+  Xinyue Lou — (from Kings College London, between 07/2024-09/2024)<br>
+  Adam Rozzio — (from ENS Paris-Saclay, between 04/2024-07/2024)<br>
+  O. Fabian Gonzalez H. — (from Universidad Carlos III de Madrid, between 10/2023-04/2024).<br>
+  Tim Wang — <i>Generative modelling with adaptive Langevin dynamics</i>, Summer 2023 (Imperial - BSc).
+
+
+
+  <h4>Masters</h4>
+  Matthew Young — <i>Generative Protein Design</i> (MRes) <br>
+  Tim Wang - <i>Flow Matching for Inverse Problems</i> (MSc at Oxford, co-supervisor: George Deligiannidis) <br>
+  Ben Dowling — <i>Diffusion Models for Optimisation</i> (MSc)<br>
+  Tony Dam — <i>Gaussian Matrix Factorisation via Gibbs Sampling</i> (MSci, 2024)<br>
+  Joe Marks — <i>Generative Modelling for Data Augmentation in Factor Investing</i> (MSc, 2023)<br>
+  Rina Maletta — <i>Matrix Variate Gaussian Matrix Factorisation</i> (MSc, 2023)<br>
+  Sally Marshall — <i>A Temporal Proximal Point Method for Matrix Factorisation of Time Series</i> (MSci thesis, 2023)<br>
+  Peter Christofides Paton — <i>Investigating Generalisation in Score-Based Generative Models</i> (MEng thesis, 2023)
+  <h4>Undergraduate</h4>
+  Carlos Cardoso Correia Perello — <i>Convergence of Adaptive Importance Samplers for Unbounded Parametric Families</i> (BSc, 2023)<br>
+  Peiyi Zhou — <i>Sampling from log-concave distributions through Markov Chain Monte Carlo methods</i> (BSci, 2024)
+
+  <h4>Warwick/Cambridge</h4>
+  In my postdoctoral years at University of Warwick (2019-2021) and The Alan Turing Institute (2021-2022) (visiting University of Cambridge), I have had the pleasure of closely supervising multiple PhD students.
+  Below, I list students who wrote theses predominantly consisting of work done in close collaboration with me.<br><br>
+
+  Benjamin Boys, University of Cambridge, graduated 2025, (main supervisor Mark Girolami)<br>
+  Alex Glyn-Davies, University of Cambridge, graduated 2025, (main supervisor Mark Girolami)<br>
+  Ayman Boustati, University of Warwick, graduated 2021 (main supervisor Theodoros Damoulas)
+  </main>
+</body>
+</html>

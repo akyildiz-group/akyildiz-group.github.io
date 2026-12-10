@@ -6,50 +6,8 @@
   <title>Members | Akyıldız Group</title>
   <link rel="stylesheet" href="style.css" />
   <style>
-  .group-layout {
-    display: grid;
-    gap: 32px;
-    align-items: start;
-    margin-top: 20px;
-  }
-
-  .group-members { min-width: 0; }
-  .group-members > .member-grid { margin: 0; }
-
-  .news-feed {
-    padding: 20px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    background: #fafafa;
-    text-align: left;
-    font-size: 14px;
-    line-height: 1.6;
-    overflow-wrap: anywhere;
-  }
-
-  .news-feed h3 { margin: 0 0 16px; font-size: 20px; }
-  .news-feed > ul { list-style: none; padding: 0; margin: 0; }
-  .news-feed > ul > li { padding: 16px 0; margin: 0; }
-  .news-feed > ul > li:first-child { padding-top: 0; }
-  .news-feed > ul > li + li { border-top: 1px solid #ddd; }
-  .news-feed > ul > li > b:first-child { display: block; margin-bottom: 6px; }
-  .news-feed ul ul { padding-left: 18px; margin: 10px 0 0; }
-  .news-feed ul ul li + li { margin-top: 10px; }
-  .news-feed > p:last-child { margin: 12px 0 0; }
-
   @media (min-width: 1000px) {
     body { max-width: 1280px; }
-    .group-layout {
-      grid-template-columns: minmax(0, 1fr) 310px;
-      grid-template-areas: "members news";
-    }
-    .group-members { grid-area: members; }
-    .news-feed { grid-area: news; }
-  }
-
-  @media (prefers-color-scheme: dark) {
-    .news-feed { background: #1b1b1b; border-color: #333; }
-    .news-feed > ul > li + li { border-color: #333; }
   }
 
   .member-grid {
@@ -156,8 +114,6 @@
   </header>
   <main>
 <h3 id="group-members-title">Group Members</h3>
-<div class="group-layout">
-
 <section class="group-members" aria-labelledby="group-members-title">
   <div class="member-grid">
     <div class="member-card">
@@ -307,25 +263,6 @@
   </div>
 
 </section>
-<aside class="news-feed" aria-labelledby="group-news-title">
-<h3 id="group-news-title">News from the Group</h3>
-<ul>
-  <li><b>September 2026:</b> Congratulations to <a href="https://profiles.imperial.ac.uk/tim.wang20">Tim Wang</a> and <a href="https://matsagad.com/about">Matthew Young</a> for having their papers accepted at <b>NeurIPS 2026</b>! The group will present two papers:
-    <ul>
-    <li><a href="https://arxiv.org/abs/2601.21951">Diffusion Path Samplers via Sequential Monte Carlo</a>: This paper introduces a new method for sampling diffusion paths using sequential Monte Carlo techniques.
-    </li>
-    <li><a href="https://arxiv.org/abs/2605.07907">Consistency Regularised Gradient Flows for Inverse Problems</a>: This paper presents a novel approach to solving inverse problems using consistency regularized gradient flows.
-    </li>
-  </ul>
-  </li>
-
-  <li><b>June 2026:</b> Congratulations to <a href="https://joanna-marks.github.io/">Joanna Marks</a> and <a href="https://profiles.imperial.ac.uk/tim.wang20">Tim Wang</a> on having their paper, <a href="https://arxiv.org/abs/2510.12311">Learning Latent Energy-Based Models via Interacting Particle Langevin Dynamics</a>, accepted for an oral presentation at <b>UAI 2026</b>! Out of more than 1,000 submissions, only 24 papers were selected for oral presentations -- so it is fantastic news, and well deserved!</li>
-  <li><b>May 2026:</b> Congratulations to James Cuin for getting his paper, <a href="https://arxiv.org/abs/2601.22003">Efficient Stochastic Optimisation via Sequential Monte Carlo</a>, accepted at <b>ICML 2026</b>!</li>
-</ul>
-<p><a href="https://odakyildiz.com/group/oldnews.html">Older news</a></p>
-
-</aside>
-</div>
 
   <h3>Past (Imperial)</h3>
 

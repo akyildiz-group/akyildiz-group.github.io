@@ -55,8 +55,9 @@
   text-align: center;
 }
 
-.site-header .author {
-  font-size: clamp(1.125rem, 5.7vw, 1.5rem);
+/* Use the same desktop menu size as odakyildiz.com. */
+.site-header .desktop-nav {
+  font-size: 1.5rem;
 }
 
 /* Hide the loading message when JavaScript is disabled. */
